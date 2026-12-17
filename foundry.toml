@@ -1,0 +1,14 @@
+[profile.default]
+src = "src"
+out = "out"
+libs = ["lib"]
+
+# The course target is Solidity ^0.8.24. Pin the compiler so every build
+# uses that version instead of whatever Forge would pick by default.
+solc = "0.8.24"
+evm_version = "cancun"
+
+# Deploy.s.sol writes deployments/<chainid>.json. Attack.s.sol reads it.
+fs_permissions = [{ access = "read-write", path = "./deployments" }]
+
+# See more config options https://github.com/foundry-rs/foundry/blob/master/crates/config/README.md#all-options
