@@ -171,12 +171,12 @@ Sepolia chain id is 11155111, so the address file is `deployments/11155111.json`
 
 ## Sepolia contracts
 
-Fill these in after you deploy. The stock, USDC, and feed are still the mocks.
+The stock, USDC, and feed are still the mocks.
 
 | Contract | Sepolia link |
 | --- | --- |
-| MockStock | https://sepolia.etherscan.io/address/STOCK_ADDRESS |
-| MockUSDC | https://sepolia.etherscan.io/address/USDC_ADDRESS |
-| MockStockFeed | https://sepolia.etherscan.io/address/FEED_ADDRESS |
-| NaiveVault | https://sepolia.etherscan.io/address/NAIVE_ADDRESS |
-| GuardedVault | https://sepolia.etherscan.io/address/GUARDED_ADDRESS |
+| MockStock | https://sepolia.etherscan.io/address/0x6068815215A8a6492A9F11009A307319e273bCd1 |
+| MockUSDC | https://sepolia.etherscan.io/address/0xd169243718E5C51f32F0F6083370c4f7c924b41c |
+| MockStockFeed | https://sepolia.etherscan.io/address/0x14cAa7360078B6d7575E46BdADC666471621367b |
+| NaiveVault | https://sepolia.etherscan.io/address/0x398A81297B8dd199965EC4dCaa2196f7a23F21b9 |
+| GuardedVault | https://sepolia.etherscan.io/address/0x654E8F58efE0140F128A5B87d13D6A29e03AB414 |
